@@ -42,23 +42,19 @@
 
 ## 软件界面预览
 
-### 1. 工作台总览
-![工作台总览](./images/01-dashboard.png)
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230106_855" src="https://github.com/user-attachments/assets/a4698fa8-185a-441b-b0c2-4fa138c8aa1d" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230054_635" src="https://github.com/user-attachments/assets/a4d71237-f9d7-4149-814c-a1b15cb682f5" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230036_189" src="https://github.com/user-attachments/assets/46dbcc8c-e7fe-47c2-99e7-968053561bc8" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230029_832" src="https://github.com/user-attachments/assets/53e406d4-5fc6-4caa-8e5e-7d544bb6c8e8" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230007_653" src="https://github.com/user-attachments/assets/22a6452d-a69a-4777-aa45-fbbf8beb89ac" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230228_130" src="https://github.com/user-attachments/assets/82a9b027-72b4-4078-a224-a4ced3618ab5" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230205_467" src="https://github.com/user-attachments/assets/c890984b-050d-4339-995f-b3e4cb75543c" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230158_954" src="https://github.com/user-attachments/assets/93eb528a-a2e5-491b-ac3a-6cd7d5bcd187" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230147_976" src="https://github.com/user-attachments/assets/a37fea6e-dbfb-494b-9ff5-099f680903ed" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230133_204" src="https://github.com/user-attachments/assets/0c78a195-608f-4653-94a7-3d44350d7e1d" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230121_927" src="https://github.com/user-attachments/assets/9c24ddc0-684c-4be9-bd8f-7cc570c57c33" />
+<img width="1280" height="939" alt="ScreenShot_2026-12-05_230113_880" src="https://github.com/user-attachments/assets/1bdbf97e-23cf-4e61-9593-7332cf08687a" />
 
-### 2. 剧库选剧与实时采集（剧转转 / BigSpy）
-![剧库选剧与采集](./images/02-source.png)
-
-### 3. AI 批量剪辑与多版本成片库
-![AI 批量剪辑](./images/03-studio.png)
-
-### 4. 账号矩阵、批量登录与自动建主页
-![账号矩阵管理](./images/04-matrix.png)
-
-### 5. 全自动排期发布与执行监控
-![自动排期发布](./images/05-schedule.png)
-
-### 6. 系统设置、AI 助手与帮助中心
-![系统设置](./images/06-settings.png)
 
 ---
 
