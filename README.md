@@ -5,6 +5,13 @@
 
 ---
 
+
+
+
+https://github.com/user-attachments/assets/62aa2bfb-b93f-4a75-8754-7dec48938e2e
+
+
+
 ## 快速下载安装
 
 - **直接下载安装包**：[短剧出海_1.0.29_x64-setup.exe](./短剧出海_1.0.29_x64-setup.exe)
