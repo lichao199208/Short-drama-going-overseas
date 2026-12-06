@@ -42,21 +42,25 @@
 
 ## 软件界面预览
 
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230106_855" src="https://github.com/user-attachments/assets/a4698fa8-185a-441b-b0c2-4fa138c8aa1d" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230054_635" src="https://github.com/user-attachments/assets/a4d71237-f9d7-4149-814c-a1b15cb682f5" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230036_189" src="https://github.com/user-attachments/assets/46dbcc8c-e7fe-47c2-99e7-968053561bc8" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230029_832" src="https://github.com/user-attachments/assets/53e406d4-5fc6-4caa-8e5e-7d544bb6c8e8" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230007_653" src="https://github.com/user-attachments/assets/22a6452d-a69a-4777-aa45-fbbf8beb89ac" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230228_130" src="https://github.com/user-attachments/assets/82a9b027-72b4-4078-a224-a4ced3618ab5" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230205_467" src="https://github.com/user-attachments/assets/c890984b-050d-4339-995f-b3e4cb75543c" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230158_954" src="https://github.com/user-attachments/assets/93eb528a-a2e5-491b-ac3a-6cd7d5bcd187" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230147_976" src="https://github.com/user-attachments/assets/a37fea6e-dbfb-494b-9ff5-099f680903ed" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230133_204" src="https://github.com/user-attachments/assets/0c78a195-608f-4653-94a7-3d44350d7e1d" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230121_927" src="https://github.com/user-attachments/assets/9c24ddc0-684c-4be9-bd8f-7cc570c57c33" />
-<img width="1280" height="939" alt="ScreenShot_2026-12-05_230113_880" src="https://github.com/user-attachments/assets/1bdbf97e-23cf-4e61-9593-7332cf08687a" />
+<img width="1280" height="760" alt="d99e9a0f-315d-4644-9e80-f798cd4c1fde" src="https://github.com/user-attachments/assets/1bd5e510-6484-4256-aaad-10e0d20340ab" />
+<img width="1280" height="760" alt="c1c41bf2-6b6b-4fce-92d2-9dc5109c0e34" src="https://github.com/user-attachments/assets/d9182d9c-a0be-47cc-b5c4-246881cd2f48" />
+<img width="1280" height="760" alt="b75c2315-40d6-4f28-afaf-3aa60ffef732" src="https://github.com/user-attachments/assets/7e56cf9a-0a62-4018-a623-dffbb4a24cb7" />
+<img width="1280" height="760" alt="a6a5b778-f6af-4592-b4b7-bb94daca4a92" src="https://github.com/user-attachments/assets/d4009c29-6854-4015-a2c6-0ff002e5a14c" />
+<img width="1280" height="760" alt="909093ca-3291-4d58-aa3e-e068a92f75fd" src="https://github.com/user-attachments/assets/bcdb65da-bd5d-452b-a833-86276f0cf7b0" />
+<img width="1280" height="760" alt="674801b7-be2c-41da-b078-8d78d4a9385a" src="https://github.com/user-attachments/assets/e3433b6d-cc24-4ff3-98cf-e501ab7e1b94" />
+<img width="1280" height="760" alt="67328e13-410c-4434-a5f2-0e2f5e4454c9" src="https://github.com/user-attachments/assets/b15410dd-53d3-4ed8-b0e7-34e74908accc" />
+<img width="1280" height="760" alt="678c6c4d-7a5c-407e-9f5e-a306b25ab33d" src="https://github.com/user-attachments/assets/fc22e494-f879-470d-8fd9-a2d5d093b2b3" />
+<img width="1280" height="760" alt="671b5ac0-0e97-4e68-bf6a-8ede5d52cec0" src="https://github.com/user-attachments/assets/5fcb92bb-e6cd-4ac6-bb4c-773bc584e4a9" />
+<img width="1280" height="1024" alt="48f5631a1e8c744743b2590e1e8fef35" src="https://github.com/user-attachments/assets/029f30cf-db66-4c16-84d8-0453c639c17d" />
+<img width="1280" height="760" alt="44d00324-116b-404b-9e3e-27d0a6823e5f" src="https://github.com/user-attachments/assets/e5a86e26-da50-4033-ba3b-0c8c75e862ac" />
+<img width="1280" height="760" alt="9a3d8cae-051a-461f-a233-f8e6ea75ebc4" src="https://github.com/user-attachments/assets/1a1ff6d5-8175-4918-8956-4f98b45a5098" />
+<img width="1280" height="760" alt="8aaf617c-331d-486f-aa62-f3a79b704bc0" src="https://github.com/user-attachments/assets/4f3f8d8f-19e9-4e22-96e7-49021a4a4d47" />
+<img width="1280" height="760" alt="7f72374e-2065-415d-9dae-401d7074e2c8" src="https://github.com/user-attachments/assets/ba50059f-f84d-4ce4-a406-3ac5f1243fc8" />
+<img width="1280" height="760" alt="ee1b474c-adff-4cf6-a10f-a33383155fca" src="https://github.com/user-attachments/assets/50be5c83-51c0-4062-be08-0e02cc2a249e" />
+<img width="1280" height="760" alt="db7e68d9-5fd2-4d92-9457-2a29bf17d1dd" src="https://github.com/user-attachments/assets/d7f2dcb8-d83d-4309-a5fe-887bef0ee85b" />
 
 
----
+
 
 ## 快速上手流程
 
